@@ -58,5 +58,5 @@ curl localhost:8080/health
 
 ## Notes
 
-- Action versions are pinned to major versions or release tags. Check for newer releases before reuse.
+- **Supply-chain safety:** the Trivy action is pinned to a full commit SHA, not a tag. In March 2026 attackers force-pushed malicious code over most `trivy-action` version tags, so tags alone are not a safe way to pin third-party actions. Other actions use major version tags. Check for newer releases before reuse.
 - The `deploy-prod` job is a placeholder that shows the promotion step. In a real setup it would update the production values file the same way as dev.
