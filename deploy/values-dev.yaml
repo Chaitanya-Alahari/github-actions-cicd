@@ -1,0 +1,6 @@
+# Image tag for the dev environment.
+# The pipeline updates this value after every successful build on main.
+# ArgoCD (see the argocd-helm-gitops project) watches this file and deploys the change.
+image:
+  repository: ghcr.io/chaitanya-alahari/github-actions-cicd
+  tag: "latest"
