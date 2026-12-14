@@ -3,4 +3,4 @@
 # ArgoCD (see the argocd-helm-gitops project) watches this file and deploys the change.
 image:
   repository: ghcr.io/chaitanya-alahari/github-actions-cicd
-  tag: "latest"
+  tag: "sha-9148562"
